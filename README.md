@@ -11,4 +11,20 @@ A curated collection of LeetCode solutions implemented in C++/Python as part of 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
