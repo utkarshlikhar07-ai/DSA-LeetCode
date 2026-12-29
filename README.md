@@ -6,6 +6,7 @@ A curated collection of LeetCode solutions implemented in C++/Python as part of 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0053-maximum-subarray) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
@@ -27,4 +28,12 @@ A curated collection of LeetCode solutions implemented in C++/Python as part of 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0100-same-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
