@@ -57,4 +57,12 @@ A curated collection of LeetCode solutions implemented in C++/Python as part of 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
