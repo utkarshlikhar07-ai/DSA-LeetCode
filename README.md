@@ -75,4 +75,8 @@ A curated collection of LeetCode solutions implemented in C++/Python as part of 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
