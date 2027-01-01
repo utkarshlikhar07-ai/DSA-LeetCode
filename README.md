@@ -79,4 +79,12 @@ A curated collection of LeetCode solutions implemented in C++/Python as part of 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/utkarshlikhar07-ai/DSA-LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
